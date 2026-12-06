@@ -1,3 +1,5 @@
+![Athanor: Durable project context and safe agent workflows](docs/assets/athanor-banner.jpg)
+
 # Athanor
 
 **English** | [Português (Brasil)](README.pt-BR.md)

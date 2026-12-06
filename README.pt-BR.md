@@ -1,3 +1,5 @@
+![Athanor: contexto durável de projeto e fluxos seguros para agentes](docs/assets/athanor-banner.jpg)
+
 # Athanor
 
 [English](README.md) | **Português (Brasil)**
